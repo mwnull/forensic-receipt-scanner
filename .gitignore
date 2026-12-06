@@ -1,7 +1,4 @@
 dashboard.py
-my-project/
-liquidation/
-torvanna/
 __pycache__/
 *.db
 *.csv
